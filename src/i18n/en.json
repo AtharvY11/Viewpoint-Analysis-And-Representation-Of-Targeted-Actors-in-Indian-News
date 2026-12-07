@@ -1,0 +1,101 @@
+{
+  "brand": {
+    "name": "VARTA",
+    "devanagari": "वार्ता",
+    "tagline": "Entity-Centric Opinion Analysis for Indian-Language News",
+    "headline": "Who said what — and how is everyone framed?"
+  },
+  "nav": {
+    "home": "Home",
+    "analysis": "Analysis",
+    "history": "History",
+    "profile": "Profile",
+    "settings": "Settings",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "themeLight": "Light Theme",
+    "themeDark": "Dark Theme"
+  },
+  "hero": {
+    "title": "Who said what — and how is everyone framed?",
+    "subtitle": "Extract fine-grained 5-tuple stakeholder framing from English and Hindi news stories. Identify target entities, direct speech, framing opinions, polarity, and intensity with newsroom precision.",
+    "ctaAnalyze": "Analyse a document",
+    "ctaExample": "See an example",
+    "supportedLangs": "Supported Languages",
+    "moreComing": "More Indian languages coming later."
+  },
+  "tupleExplainer": {
+    "title": "How VARTA reads a story",
+    "subtitle": "Every stakeholder is deconstructed into a verified 5-tuple record",
+    "step1Title": "1. Target Entity",
+    "step1Desc": "The primary actor, organization, ministry, or public figure identified in the passage.",
+    "step2Title": "2. Opinion By Entity",
+    "step2Desc": "Exact quotes, stances, claims, or statements uttered directly by the target stakeholder.",
+    "step3Title": "3. Opinion On Entity",
+    "step3Desc": "Editorial framing, critiques, accusations, or praise expressed by others towards this stakeholder.",
+    "step4Title": "4. Polarity",
+    "step4Desc": "Evaluated framing stance: Positive (▲), Negative (▼), or Factual (●).",
+    "step5Title": "5. Intensity",
+    "step5Desc": "Calibrated strength of the opinion: Low (1), Medium (2), or High (3)."
+  },
+  "audience": {
+    "title": "Who VARTA is built for",
+    "subtitle": "Built for discerning media analysts, journalists, and institutional researchers",
+    "role1Title": "Journalists & Newsrooms",
+    "role1Desc": "Verify editorial balance across reporting, track quote attribution, and spot skewed framing in draft stories.",
+    "role2Title": "Media & Intelligence Analysts",
+    "role2Desc": "Track corporate, political, and institutional sentiment trends across bilingual English and Hindi reporting.",
+    "role3Title": "Fact-Checkers & Monitors",
+    "role3Desc": "Distinguish factual assertions from charged opinions, isolating contentious claims for verification.",
+    "role4Title": "Researchers & Students",
+    "role4Desc": "Extract structured computational opinion datasets from raw vernacular corpus archives."
+  },
+  "metricsSummary": {
+    "title": "Core Intelligence Metrics",
+    "subtitle": "Objective mathematical framing indicators calculated deterministically",
+    "nsiTitle": "Net Sentiment Index (NSI)",
+    "nsiDesc": "Ranges from −1.00 to +1.00, weighting both polarity direction and intensity strength.",
+    "coverageTitle": "Opinion Coverage",
+    "coverageDesc": "Percentage of stakeholders subject to explicit external evaluative framing.",
+    "intensityTitle": "Average Intensity",
+    "intensityDesc": "Calibrated 1.0 to 3.0 scale measuring rhetorical charge and vehemence."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "q1": "Which Indian languages does VARTA support?",
+    "a1": "VARTA is specifically trained on and supports English and Hindi. Support for other Indian languages is planned.",
+    "q2": "What happens if an entity is mentioned but has no external opinion expressed toward it?",
+    "a2": "VARTA strictly adheres to §1 validation rules: if 'opinion_on_target_entity' is empty, polarity and intensity must both be null. This is marked cleanly as 'No opinion expressed' rather than an error.",
+    "q3": "Can I connect my own fine-tuned model via Google Colab?",
+    "a3": "Yes! In Settings > Developer, simply paste your active Colab ngrok tunnel URL and test connectivity in one click.",
+    "q4": "How does the Entity Lens work?",
+    "a4": "Hovering or focusing any stakeholder card or highlighted sentence dims all unrelated elements to 25%, letting you trace an actor's presence across long documents instantaneously."
+  },
+  "footer": {
+    "tagline": "VARTA — Computational Opinion Tuple Extraction for Vernacular News",
+    "modelVersion": "Model v2.4-bilingual",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "about": "About Project",
+    "rights": "All rights reserved. Designed for newsroom field research."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "close": "Close",
+    "copied": "Copied to clipboard",
+    "positive": "Positive",
+    "negative": "Negative",
+    "factual": "Factual",
+    "noOpinion": "No opinion expressed",
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "english": "English",
+    "hindi": "हिन्दी"
+  }
+}

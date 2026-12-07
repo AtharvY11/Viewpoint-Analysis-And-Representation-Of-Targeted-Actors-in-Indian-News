@@ -1,0 +1,46 @@
+{
+  "doc_id": "doc_en_001",
+  "title": "Finance Ministry and RBI Announce Coordinated Policy to Tame Food Inflation",
+  "language": "English",
+  "text": "The Ministry of Finance presented an ambitious fiscal roadmap today, claiming that targeted fuel tax rationalization and buffer stock operations will swiftly bring retail prices under control. While retail traders welcomed the liquidity measures, the Opposition Coalition sharply criticized the package as a desperate cosmetic measure that offers no genuine structural relief to salaried workers. Meanwhile, Reserve Bank of India Governor affirmed that headline inflation is steadily moderating toward the four percent target, adding that the central bank remains vigilant against recurring food price spikes. The Confederation of Indian Industry lauded the policy package as a prudent, growth-conscious intervention that preserves capital expenditure while shielding vulnerable households.",
+  "tuples": [
+    {
+      "target_entity": "Ministry of Finance",
+      "opinion_by_target_entity": "targeted fuel tax rationalization and buffer stock operations will swiftly bring retail prices under control",
+      "opinion_on_target_entity": "an ambitious fiscal roadmap",
+      "polarity_towards_target_entity": "Positive",
+      "intensity": "Medium",
+      "confidence": { "polarity": 0.94, "intensity": 0.88 },
+      "needs_review": false
+    },
+    {
+      "target_entity": "Opposition Coalition",
+      "opinion_by_target_entity": "a desperate cosmetic measure that offers no genuine structural relief to salaried workers",
+      "opinion_on_target_entity": "sharply criticized the package",
+      "polarity_towards_target_entity": "Negative",
+      "intensity": "High",
+      "confidence": { "polarity": 0.96, "intensity": 0.92 },
+      "needs_review": false
+    },
+    {
+      "target_entity": "Reserve Bank of India",
+      "opinion_by_target_entity": "headline inflation is steadily moderating toward the four percent target, adding that the central bank remains vigilant against recurring food price spikes",
+      "opinion_on_target_entity": "",
+      "polarity_towards_target_entity": null,
+      "intensity": null,
+      "confidence": { "polarity": 0.89, "intensity": 0.85 },
+      "needs_review": false
+    },
+    {
+      "target_entity": "Confederation of Indian Industry",
+      "opinion_by_target_entity": "a prudent, growth-conscious intervention that preserves capital expenditure while shielding vulnerable households",
+      "opinion_on_target_entity": "lauded the policy package",
+      "polarity_towards_target_entity": "Positive",
+      "intensity": "High",
+      "confidence": { "polarity": 0.92, "intensity": 0.89 },
+      "needs_review": false
+    }
+  ],
+  "model_version": "v2.4-bilingual",
+  "latency_ms": 780
+}

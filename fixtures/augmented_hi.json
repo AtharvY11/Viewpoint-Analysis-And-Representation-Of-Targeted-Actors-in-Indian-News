@@ -1,0 +1,46 @@
+{
+  "doc_id": "doc_hi_002",
+  "title": "रेलवे आधुनिकीकरण और कृषि बजट पर विभिन्न पक्षों की राय",
+  "language": "Hindi",
+  "text": "वित्त मंत्रालय ने आज संसद में घोषणा की कि आधुनिक अवसंरचना के लिए रिकॉर्ड पूंजीगत व्यय से आर्थिक वृद्धि को नई गति मिलेगी। दूसरी ओर, किसान संयुक्त मोर्चा ने कड़े शब्दों में बजट आवंटन को निराशाजनक और किसानों की अनदेखी करने वाला फैसला करार दिया। इसी बीच भारतीय रेलवे ने दावा किया कि नई सुरक्षा प्रणालियों और वंदे भारत नेटवर्क के विस्तार से यात्रा समय में अभूतपूर्व कमी आएगी। उद्योग मंडल ने इस योजना की सराहना करते हुए कहा कि विनिर्माण क्षेत्र और लॉजिस्टिक्स को इससे भारी प्रोत्साहन मिलेगा।",
+  "tuples": [
+    {
+      "target_entity": "वित्त मंत्रालय",
+      "opinion_by_target_entity": "आधुनिक अवसंरचना के लिए रिकॉर्ड पूंजीगत व्यय से आर्थिक वृद्धि को नई गति मिलेगी",
+      "opinion_on_target_entity": "",
+      "polarity_towards_target_entity": null,
+      "intensity": null,
+      "confidence": { "polarity": 0.95, "intensity": 0.90 },
+      "needs_review": false
+    },
+    {
+      "target_entity": "किसान संयुक्त मोर्चा",
+      "opinion_by_target_entity": "निराशाजनक और किसानों की अनदेखी करने वाला फैसला",
+      "opinion_on_target_entity": "कड़े शब्दों में बजट आवंटन को निराशाजनक करार दिया",
+      "polarity_towards_target_entity": "Negative",
+      "intensity": "High",
+      "confidence": { "polarity": 0.98, "intensity": 0.94 },
+      "needs_review": false
+    },
+    {
+      "target_entity": "भारतीय रेलवे",
+      "opinion_by_target_entity": "नई सुरक्षा प्रणालियों और वंदे भारत नेटवर्क के विस्तार से यात्रा समय में अभूतपूर्व कमी आएगी",
+      "opinion_on_target_entity": "",
+      "polarity_towards_target_entity": null,
+      "intensity": null,
+      "confidence": { "polarity": 0.91, "intensity": 0.88 },
+      "needs_review": false
+    },
+    {
+      "target_entity": "उद्योग मंडल",
+      "opinion_by_target_entity": "विनिर्माण क्षेत्र और लॉजिस्टिक्स को इससे भारी प्रोत्साहन मिलेगा",
+      "opinion_on_target_entity": "इस योजना की सराहना करते हुए कहा",
+      "polarity_towards_target_entity": "Positive",
+      "intensity": "Medium",
+      "confidence": { "polarity": 0.93, "intensity": 0.87 },
+      "needs_review": false
+    }
+  ],
+  "model_version": "v2.4-bilingual",
+  "latency_ms": 840
+}

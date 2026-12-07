@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <defs>
+    <!-- Half-and-half clipping for polarity split -->
+    <clipPath id="bubbleClip">
+      <path d="M 26 18 H 94 A 18 18 0 0 1 112 36 V 76 A 18 18 0 0 1 94 94 H 52 L 32 108 V 94 H 26 A 18 18 0 0 1 8 76 V 36 A 18 18 0 0 1 26 18 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Left half Sage, Right half Soft White (Paper) -->
+  <g clip-path="url(#bubbleClip)">
+    <rect x="0" y="0" width="60" height="120" fill="#A9B887" />
+    <rect x="60" y="0" width="60" height="120" fill="#E8E9DF" />
+  </g>
+
+  <!-- Bubble Outline in Deep Olive -->
+  <path d="M 26 18 H 94 A 18 18 0 0 1 112 36 V 76 A 18 18 0 0 1 94 94 H 52 L 32 108 V 94 H 26 A 18 18 0 0 1 8 76 V 36 A 18 18 0 0 1 26 18 Z" 
+        stroke="#2E3D28" stroke-width="4.5" stroke-linejoin="round" />
+
+  <!-- Devanagari Letter 'व' (Bold, Outlined Path) in Deep Olive -->
+  <!-- Top Shirorekha -->
+  <rect x="42" y="36" width="38" height="5.5" rx="2" fill="#2E3D28" />
+  <!-- Vertical Danda -->
+  <rect x="72" y="36" width="6" height="40" rx="2" fill="#2E3D28" />
+  <!-- Circular Loop of 'व' -->
+  <path d="M 73 57 C 73 47, 46 47, 46 57 C 46 67, 73 67, 73 57 Z" 
+        stroke="#2E3D28" stroke-width="5.5" stroke-linecap="round" fill="none" />
+
+  <!-- Underline 'Headline Rule' with Five 5-Tuple Nodes -->
+  <line x1="38" y1="84" x2="82" y2="84" stroke="#2E3D28" stroke-width="2.5" stroke-linecap="round" />
+  <circle cx="38" cy="84" r="3" fill="#2E3D28" />
+  <circle cx="49" cy="84" r="3" fill="#2E3D28" />
+  <circle cx="60" cy="84" r="3" fill="#2E3D28" />
+  <circle cx="71" cy="84" r="3" fill="#2E3D28" />
+  <circle cx="82" cy="84" r="3" fill="#2E3D28" />
+</svg>
